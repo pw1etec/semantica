@@ -229,7 +229,3 @@ Use **um** de cada onde fizer sentido. Esses marcos ajudam navegação por tecla
   <small>&copy; 2025 — Todos os direitos reservados.</small>
 </footer>
 ```
-
----
-
-Se quiser, eu transformo esse guia em **PDF bonitão** com capa/índice pro Teams ou deixo como **canvas** pra você editar com a turma. Quer nesse formato?
